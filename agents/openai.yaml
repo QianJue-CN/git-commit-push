@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Commit Local"
+  short_description: "分析暂存或可暂存变更并按模块生成 Git 提交信息，仅允许本地提交"
+  default_prompt: "Use $git-commit-local to analyze staged changes, stage intended working-tree changes when the staging area is empty, format multi-module changes as `type (module): 中文摘要` sections separated by `------`, and commit safely to the local repository only. Refuse any automatic sync or push to a remote."
